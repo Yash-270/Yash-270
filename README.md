@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi, I'm Yash Kumar 👋
 
-<!--
-**Yash-270/Yash-270** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student at KIET
 
-Here are some ideas to get you started:
+💻 Full Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Building scalable web applications using MERN & Next.js
+
+## Tech Stack
+
+- Java
+- JavaScript
+- React.js
+- Next.js
+- Node.js
+- Express.js
+- MongoDB
+- Redis
+- AWS
+- Docker
+
+## Featured Projects
+
+### ResumeAI
+AI-powered resume builder with ATS scoring, LinkedIn & GitHub analysis and AI suggestions.
+
+### ShopVerse
+Full-stack e-commerce platform with Razorpay, Redis caching and role-based authentication.
+
+### JobPortal
+Multi-role job portal with recruiter, admin and candidate dashboards.
+
+### VoteSure
+Secure online voting platform with one-vote-per-user mechanism.
+
+## Current Focus
+
+- Data Structures & Algorithms
+- AWS Cloud
+- Docker
+- DevOps
+- CI/CD
+
+## Connect With Me
+
+- LinkedIn: https://linkedin.com/in/yash-kumar-208315318
+- GitHub: https://github.com/Yash-270
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge)
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge)
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge)
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge)
